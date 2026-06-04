@@ -1,0 +1,15 @@
+F:\JOENISH_FINAL_PRROJECT\JNT-Tools\Backend\Repository Layer\bin\Debug\net7.0\Repository Layer.deps.json
+F:\JOENISH_FINAL_PRROJECT\JNT-Tools\Backend\Repository Layer\bin\Debug\net7.0\Repository Layer.dll
+F:\JOENISH_FINAL_PRROJECT\JNT-Tools\Backend\Repository Layer\bin\Debug\net7.0\Repository Layer.pdb
+F:\JOENISH_FINAL_PRROJECT\JNT-Tools\Backend\Repository Layer\bin\Debug\net7.0\Domain Layer.dll
+F:\JOENISH_FINAL_PRROJECT\JNT-Tools\Backend\Repository Layer\bin\Debug\net7.0\Domain Layer.pdb
+F:\JOENISH_FINAL_PRROJECT\JNT-Tools\Backend\Repository Layer\obj\Debug\net7.0\Repository Layer.csproj.AssemblyReference.cache
+F:\JOENISH_FINAL_PRROJECT\JNT-Tools\Backend\Repository Layer\obj\Debug\net7.0\Repository Layer.GeneratedMSBuildEditorConfig.editorconfig
+F:\JOENISH_FINAL_PRROJECT\JNT-Tools\Backend\Repository Layer\obj\Debug\net7.0\Repository Layer.AssemblyInfoInputs.cache
+F:\JOENISH_FINAL_PRROJECT\JNT-Tools\Backend\Repository Layer\obj\Debug\net7.0\Repository Layer.AssemblyInfo.cs
+F:\JOENISH_FINAL_PRROJECT\JNT-Tools\Backend\Repository Layer\obj\Debug\net7.0\Repository Layer.csproj.CoreCompileInputs.cache
+F:\JOENISH_FINAL_PRROJECT\JNT-Tools\Backend\Repository Layer\obj\Debug\net7.0\Repository Layer.csproj.CopyComplete
+F:\JOENISH_FINAL_PRROJECT\JNT-Tools\Backend\Repository Layer\obj\Debug\net7.0\Repository Layer.dll
+F:\JOENISH_FINAL_PRROJECT\JNT-Tools\Backend\Repository Layer\obj\Debug\net7.0\refint\Repository Layer.dll
+F:\JOENISH_FINAL_PRROJECT\JNT-Tools\Backend\Repository Layer\obj\Debug\net7.0\Repository Layer.pdb
+F:\JOENISH_FINAL_PRROJECT\JNT-Tools\Backend\Repository Layer\obj\Debug\net7.0\ref\Repository Layer.dll

@@ -1,0 +1,14 @@
+F:\JOENISH_FINAL_PRROJECT\JNT-Tools\Backend\Domain Layer\bin\Debug\net7.0\Domain Layer.deps.json
+F:\JOENISH_FINAL_PRROJECT\JNT-Tools\Backend\Domain Layer\bin\Debug\net7.0\Domain Layer.runtimeconfig.json
+F:\JOENISH_FINAL_PRROJECT\JNT-Tools\Backend\Domain Layer\bin\Debug\net7.0\Domain Layer.dll
+F:\JOENISH_FINAL_PRROJECT\JNT-Tools\Backend\Domain Layer\bin\Debug\net7.0\Domain Layer.pdb
+F:\JOENISH_FINAL_PRROJECT\JNT-Tools\Backend\Domain Layer\obj\Debug\net7.0\Domain Layer.csproj.AssemblyReference.cache
+F:\JOENISH_FINAL_PRROJECT\JNT-Tools\Backend\Domain Layer\obj\Debug\net7.0\Domain Layer.GeneratedMSBuildEditorConfig.editorconfig
+F:\JOENISH_FINAL_PRROJECT\JNT-Tools\Backend\Domain Layer\obj\Debug\net7.0\Domain Layer.AssemblyInfoInputs.cache
+F:\JOENISH_FINAL_PRROJECT\JNT-Tools\Backend\Domain Layer\obj\Debug\net7.0\Domain Layer.AssemblyInfo.cs
+F:\JOENISH_FINAL_PRROJECT\JNT-Tools\Backend\Domain Layer\obj\Debug\net7.0\Domain Layer.csproj.CoreCompileInputs.cache
+F:\JOENISH_FINAL_PRROJECT\JNT-Tools\Backend\Domain Layer\obj\Debug\net7.0\Domain Layer.dll
+F:\JOENISH_FINAL_PRROJECT\JNT-Tools\Backend\Domain Layer\obj\Debug\net7.0\refint\Domain Layer.dll
+F:\JOENISH_FINAL_PRROJECT\JNT-Tools\Backend\Domain Layer\obj\Debug\net7.0\Domain Layer.pdb
+F:\JOENISH_FINAL_PRROJECT\JNT-Tools\Backend\Domain Layer\obj\Debug\net7.0\Domain Layer.genruntimeconfig.cache
+F:\JOENISH_FINAL_PRROJECT\JNT-Tools\Backend\Domain Layer\obj\Debug\net7.0\ref\Domain Layer.dll

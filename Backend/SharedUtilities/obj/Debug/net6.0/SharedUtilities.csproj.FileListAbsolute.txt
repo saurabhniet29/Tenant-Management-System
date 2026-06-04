@@ -1,0 +1,11 @@
+F:\JOENISH_FINAL_PRROJECT\JNT-Tools\Backend\SharedUtilities\bin\Debug\net6.0\SharedUtilities.deps.json
+F:\JOENISH_FINAL_PRROJECT\JNT-Tools\Backend\SharedUtilities\bin\Debug\net6.0\SharedUtilities.dll
+F:\JOENISH_FINAL_PRROJECT\JNT-Tools\Backend\SharedUtilities\bin\Debug\net6.0\SharedUtilities.pdb
+F:\JOENISH_FINAL_PRROJECT\JNT-Tools\Backend\SharedUtilities\obj\Debug\net6.0\SharedUtilities.GeneratedMSBuildEditorConfig.editorconfig
+F:\JOENISH_FINAL_PRROJECT\JNT-Tools\Backend\SharedUtilities\obj\Debug\net6.0\SharedUtilities.AssemblyInfoInputs.cache
+F:\JOENISH_FINAL_PRROJECT\JNT-Tools\Backend\SharedUtilities\obj\Debug\net6.0\SharedUtilities.AssemblyInfo.cs
+F:\JOENISH_FINAL_PRROJECT\JNT-Tools\Backend\SharedUtilities\obj\Debug\net6.0\SharedUtilities.csproj.CoreCompileInputs.cache
+F:\JOENISH_FINAL_PRROJECT\JNT-Tools\Backend\SharedUtilities\obj\Debug\net6.0\SharedUtilities.dll
+F:\JOENISH_FINAL_PRROJECT\JNT-Tools\Backend\SharedUtilities\obj\Debug\net6.0\refint\SharedUtilities.dll
+F:\JOENISH_FINAL_PRROJECT\JNT-Tools\Backend\SharedUtilities\obj\Debug\net6.0\SharedUtilities.pdb
+F:\JOENISH_FINAL_PRROJECT\JNT-Tools\Backend\SharedUtilities\obj\Debug\net6.0\ref\SharedUtilities.dll
